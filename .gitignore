@@ -1,0 +1,20 @@
+# Xcode
+build/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+
+# API keys (do not commit)
+TrainAwake/Resources/Config.plist
+**/Config.plist
+*.xcconfig
+.env
+.env.local
+
+# macOS
+.DS_Store

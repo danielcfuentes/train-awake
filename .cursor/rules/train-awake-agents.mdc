@@ -1,0 +1,14 @@
+---
+description: Train Awake multi-agent context — use PLANNING, AGENTS, TASKS
+alwaysApply: true
+---
+
+# Train Awake — Multi-Agent Context
+
+- **Product and technical plan:** Read `PLANNING.md` for problem, features, tech stack (iOS/Swift/SwiftUI, Core Location, MTA GTFS), and phases.
+- **Agent roles:** Read `AGENTS.md` to see which agent you are (Data/GTFS, iOS App, or Integration/QA) and your inputs, outputs, and handoffs.
+- **Concrete tasks:** Use `TASKS.md` for your workstream (A = Data, B = iOS, C = Integration). Update task status when you complete work.
+- **Data contract:** The iOS app consumes only the JSON schema produced by the Data agent; do not duplicate GTFS parsing in the app.
+- **Paths:** Data output lives under `Data/` (or path agreed in AGENTS.md); iOS app under repo root or `ios/`. Integration agent documents final layout in root README.
+
+When the user assigns you an agent (e.g. "You are Agent 2"), follow that agent’s section in AGENTS.md and the corresponding workstream in TASKS.md.

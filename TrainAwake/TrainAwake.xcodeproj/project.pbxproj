@@ -1,0 +1,411 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B10000000000000000000001 /* TrainAwakeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000001 /* TrainAwakeApp.swift */; };
+		B10000000000000000000002 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000002 /* RootView.swift */; };
+		B10000000000000000000003 /* Stop.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000003 /* Stop.swift */; };
+		B10000000000000000000004 /* Line.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000004 /* Line.swift */; };
+		B10000000000000000000005 /* AlarmState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000005 /* AlarmState.swift */; };
+		B10000000000000000000006 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000006 /* LocationService.swift */; };
+		B10000000000000000000007 /* OneStopAwayEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000007 /* OneStopAwayEngine.swift */; };
+		B10000000000000000000008 /* AlertService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000008 /* AlertService.swift */; };
+		B10000000000000000000009 /* LineDataLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000009 /* LineDataLoader.swift */; };
+		B1000000000000000000000A /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000A /* OnboardingView.swift */; };
+		B1000000000000000000000B /* LinePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000B /* LinePickerView.swift */; };
+		B1000000000000000000000C /* StopPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000C /* StopPickerView.swift */; };
+		B1000000000000000000000D /* ActiveAlarmView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000D /* ActiveAlarmView.swift */; };
+		B1000000000000000000000E /* L_train.json in Resources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000E /* L_train.json */; };
+		B1000000000000000000000F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B2000000000000000000000F /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B20000000000000000000000 /* TrainAwake.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TrainAwake.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B20000000000000000000001 /* TrainAwakeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainAwakeApp.swift; sourceTree = "<group>"; };
+		B20000000000000000000002 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		B20000000000000000000003 /* Stop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stop.swift; sourceTree = "<group>"; };
+		B20000000000000000000004 /* Line.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Line.swift; sourceTree = "<group>"; };
+		B20000000000000000000005 /* AlarmState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmState.swift; sourceTree = "<group>"; };
+		B20000000000000000000006 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		B20000000000000000000007 /* OneStopAwayEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneStopAwayEngine.swift; sourceTree = "<group>"; };
+		B20000000000000000000008 /* AlertService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertService.swift; sourceTree = "<group>"; };
+		B20000000000000000000009 /* LineDataLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineDataLoader.swift; sourceTree = "<group>"; };
+		B2000000000000000000000A /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		B2000000000000000000000B /* LinePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinePickerView.swift; sourceTree = "<group>"; };
+		B2000000000000000000000C /* StopPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StopPickerView.swift; sourceTree = "<group>"; };
+		B2000000000000000000000D /* ActiveAlarmView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActiveAlarmView.swift; sourceTree = "<group>"; };
+		B2000000000000000000000E /* L_train.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = L_train.json; sourceTree = "<group>"; };
+		B2000000000000000000000F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B30000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B40000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				B40000000000000000000002 /* TrainAwake */,
+				B40000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B40000000000000000000002 /* TrainAwake */ = {
+			isa = PBXGroup;
+			children = (
+				B40000000000000000000004 /* App */,
+				B40000000000000000000005 /* Features */,
+				B40000000000000000000006 /* Models */,
+				B40000000000000000000007 /* Services */,
+				B40000000000000000000008 /* Resources */,
+			);
+			path = TrainAwake;
+			sourceTree = "<group>";
+		};
+		B40000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000000 /* TrainAwake.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B40000000000000000000004 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000001 /* TrainAwakeApp.swift */,
+				B20000000000000000000002 /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B40000000000000000000005 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				B40000000000000000000009 /* Onboarding */,
+				B4000000000000000000000A /* LinePicker */,
+				B4000000000000000000000B /* StopPicker */,
+				B4000000000000000000000C /* ActiveAlarm */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		B40000000000000000000006 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000003 /* Stop.swift */,
+				B20000000000000000000004 /* Line.swift */,
+				B20000000000000000000005 /* AlarmState.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B40000000000000000000007 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B20000000000000000000006 /* LocationService.swift */,
+				B20000000000000000000007 /* OneStopAwayEngine.swift */,
+				B20000000000000000000008 /* AlertService.swift */,
+				B20000000000000000000009 /* LineDataLoader.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B40000000000000000000008 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B2000000000000000000000F /* Assets.xcassets */,
+				B2000000000000000000000E /* L_train.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B40000000000000000000009 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				B2000000000000000000000A /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		B4000000000000000000000A /* LinePicker */ = {
+			isa = PBXGroup;
+			children = (
+				B2000000000000000000000B /* LinePickerView.swift */,
+			);
+			path = LinePicker;
+			sourceTree = "<group>";
+		};
+		B4000000000000000000000B /* StopPicker */ = {
+			isa = PBXGroup;
+			children = (
+				B2000000000000000000000C /* StopPickerView.swift */,
+			);
+			path = StopPicker;
+			sourceTree = "<group>";
+		};
+		B4000000000000000000000C /* ActiveAlarm */ = {
+			isa = PBXGroup;
+			children = (
+				B2000000000000000000000D /* ActiveAlarmView.swift */,
+			);
+			path = ActiveAlarm;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B50000000000000000000001 /* TrainAwake */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B60000000000000000000002 /* Build configuration list for PBXNativeTarget "TrainAwake" */;
+			buildPhases = (
+				B50000000000000000000002 /* Sources */,
+				B30000000000000000000001 /* Frameworks */,
+				B50000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TrainAwake;
+			productName = TrainAwake;
+			productReference = B20000000000000000000000 /* TrainAwake.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B70000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					B50000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = B60000000000000000000001 /* Build configuration list for PBXProject "TrainAwake" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B40000000000000000000001;
+			productRefGroup = B40000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B50000000000000000000001 /* TrainAwake */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B50000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1000000000000000000000E /* L_train.json in Resources */,
+				B1000000000000000000000F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B50000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000001 /* TrainAwakeApp.swift in Sources */,
+				B10000000000000000000002 /* RootView.swift in Sources */,
+				B10000000000000000000003 /* Stop.swift in Sources */,
+				B10000000000000000000004 /* Line.swift in Sources */,
+				B10000000000000000000005 /* AlarmState.swift in Sources */,
+				B10000000000000000000006 /* LocationService.swift in Sources */,
+				B10000000000000000000007 /* OneStopAwayEngine.swift in Sources */,
+				B10000000000000000000008 /* AlertService.swift in Sources */,
+				B10000000000000000000009 /* LineDataLoader.swift in Sources */,
+				B1000000000000000000000A /* OnboardingView.swift in Sources */,
+				B1000000000000000000000B /* LinePickerView.swift in Sources */,
+				B1000000000000000000000C /* StopPickerView.swift in Sources */,
+				B1000000000000000000000D /* ActiveAlarmView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B80000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B80000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B80000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Train Awake";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Train Awake uses your location only to alert you one stop before your destination.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.trainawake.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B80000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Train Awake";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Train Awake uses your location only to alert you one stop before your destination.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.trainawake.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B60000000000000000000001 /* Build configuration list for PBXProject "TrainAwake" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B80000000000000000000001 /* Debug */,
+				B80000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B60000000000000000000002 /* Build configuration list for PBXNativeTarget "TrainAwake" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B80000000000000000000003 /* Debug */,
+				B80000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B70000000000000000000001 /* Project object */;
+}

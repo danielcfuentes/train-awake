@@ -1,0 +1,62 @@
+{
+  "id": "L",
+  "name": "L",
+  "directions": [
+    {
+      "id": "to_canarsie",
+      "name": "8 Av → Canarsie",
+      "stops": [
+        { "id": "L01", "name": "8 Av", "latitude": 40.739777, "longitude": -74.002578 },
+        { "id": "L02", "name": "6 Av", "latitude": 40.737335, "longitude": -73.996786 },
+        { "id": "L03", "name": "14 St-Union Sq", "latitude": 40.734673, "longitude": -73.990151 },
+        { "id": "L04", "name": "3 Av", "latitude": 40.732338, "longitude": -73.986122 },
+        { "id": "L05", "name": "1 Av", "latitude": 40.730953, "longitude": -73.981628 },
+        { "id": "L06", "name": "Bedford Av", "latitude": 40.717304, "longitude": -73.956872 },
+        { "id": "L07", "name": "Lorimer St", "latitude": 40.714063, "longitude": -73.950275 },
+        { "id": "L08", "name": "Graham Av", "latitude": 40.714565, "longitude": -73.944053 },
+        { "id": "L09", "name": "Grand St", "latitude": 40.711926, "longitude": -73.940345 },
+        { "id": "L10", "name": "Montrose Av", "latitude": 40.707739, "longitude": -73.93985 },
+        { "id": "L11", "name": "Morgan Av", "latitude": 40.706152, "longitude": -73.933147 },
+        { "id": "L12", "name": "Jefferson St", "latitude": 40.706607, "longitude": -73.922913 },
+        { "id": "L13", "name": "DeKalb Av", "latitude": 40.703693, "longitude": -73.918425 },
+        { "id": "L14", "name": "Wilson Av", "latitude": 40.688864, "longitude": -73.904042 },
+        { "id": "L15", "name": "Bushwick Av-Aberdeen St", "latitude": 40.682829, "longitude": -73.905249 },
+        { "id": "L16", "name": "Broadway Junction", "latitude": 40.679365, "longitude": -73.903234 },
+        { "id": "L17", "name": "Atlantic Av", "latitude": 40.678856, "longitude": -73.903242 },
+        { "id": "L18", "name": "Sutter Av", "latitude": 40.669367, "longitude": -73.902179 },
+        { "id": "L19", "name": "Livonia Av", "latitude": 40.664038, "longitude": -73.900571 },
+        { "id": "L20", "name": "New Lots Av", "latitude": 40.658733, "longitude": -73.899277 },
+        { "id": "L21", "name": "East 105 St", "latitude": 40.650219, "longitude": -73.898495 },
+        { "id": "L22", "name": "Canarsie-Rockaway Pkwy", "latitude": 40.646654, "longitude": -73.901495 }
+      ]
+    },
+    {
+      "id": "to_8av",
+      "name": "Canarsie → 8 Av",
+      "stops": [
+        { "id": "L22", "name": "Canarsie-Rockaway Pkwy", "latitude": 40.646654, "longitude": -73.901495 },
+        { "id": "L21", "name": "East 105 St", "latitude": 40.650219, "longitude": -73.898495 },
+        { "id": "L20", "name": "New Lots Av", "latitude": 40.658733, "longitude": -73.899277 },
+        { "id": "L19", "name": "Livonia Av", "latitude": 40.664038, "longitude": -73.900571 },
+        { "id": "L18", "name": "Sutter Av", "latitude": 40.669367, "longitude": -73.902179 },
+        { "id": "L17", "name": "Atlantic Av", "latitude": 40.678856, "longitude": -73.903242 },
+        { "id": "L16", "name": "Broadway Junction", "latitude": 40.679365, "longitude": -73.903234 },
+        { "id": "L15", "name": "Bushwick Av-Aberdeen St", "latitude": 40.682829, "longitude": -73.905249 },
+        { "id": "L14", "name": "Wilson Av", "latitude": 40.688864, "longitude": -73.904042 },
+        { "id": "L13", "name": "DeKalb Av", "latitude": 40.703693, "longitude": -73.918425 },
+        { "id": "L12", "name": "Jefferson St", "latitude": 40.706607, "longitude": -73.922913 },
+        { "id": "L11", "name": "Morgan Av", "latitude": 40.706152, "longitude": -73.933147 },
+        { "id": "L10", "name": "Montrose Av", "latitude": 40.707739, "longitude": -73.93985 },
+        { "id": "L09", "name": "Grand St", "latitude": 40.711926, "longitude": -73.940345 },
+        { "id": "L08", "name": "Graham Av", "latitude": 40.714565, "longitude": -73.944053 },
+        { "id": "L07", "name": "Lorimer St", "latitude": 40.714063, "longitude": -73.950275 },
+        { "id": "L06", "name": "Bedford Av", "latitude": 40.717304, "longitude": -73.956872 },
+        { "id": "L05", "name": "1 Av", "latitude": 40.730953, "longitude": -73.981628 },
+        { "id": "L04", "name": "3 Av", "latitude": 40.732338, "longitude": -73.986122 },
+        { "id": "L03", "name": "14 St-Union Sq", "latitude": 40.734673, "longitude": -73.990151 },
+        { "id": "L02", "name": "6 Av", "latitude": 40.737335, "longitude": -73.996786 },
+        { "id": "L01", "name": "8 Av", "latitude": 40.739777, "longitude": -74.002578 }
+      ]
+    }
+  ]
+}
